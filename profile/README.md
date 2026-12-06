@@ -2,7 +2,7 @@
 
 [Pereval](https://pereval.dating/en/) connects dating platforms. People discover profiles from other services, match and exchange messages without leaving the app they joined.
 
-**[Try the sandbox](https://pereval.dating/en/docs/quickstart/)** · [API reference](https://pereval.dating/en/docs/reference/) · [Run the examples](https://github.com/pereval-dating/pereval-examples) · [Request access](https://pereval.dating/en/apply/)
+**[Try the sandbox](https://pereval.dating/en/docs/quickstart/)** · [API reference](https://pereval.dating/en/docs/reference/) · [AI Agent Integration Kit](https://pereval.dating/en/docs/agent-kit/) · [Run the examples](https://github.com/pereval-dating/pereval-examples) · [Request access](https://pereval.dating/en/apply/)
 
 ## Choose a server SDK
 
@@ -16,6 +16,11 @@
 | [Symfony bundle](https://github.com/pereval-dating/pereval-bundle) | `composer require pereval-dating/pereval-bundle` | [Packagist](https://packagist.org/packages/pereval-dating/pereval-bundle) |
 
 Use the component for explicit service wiring or the bundle for Symfony FrameworkBundle integration. Each SDK supports your own HTTP transport, middleware and logging.
+
+## Build with a coding agent
+
+- [Pereval integration skill](https://github.com/pereval-dating/pereval-examples/tree/main/skills/pereval-integration) guides a coding agent through a sandbox integration and checks for changes to the OpenAPI contract or the installed skill version.
+- [Pereval MCP demo](https://github.com/pereval-dating/pereval-mcp) includes connection examples for Codex, Claude Code and Cursor. Run `dating_flow_demo` without an account to see a synthetic feed, match, message and partner event. [MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.pereval-dating%2Fpereval-mcp/versions/latest)
 
 ## From a first request to a conversation
 
